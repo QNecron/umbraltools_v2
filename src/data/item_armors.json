@@ -1,22 +1,11 @@
 [
   {
-    "name": "Robe",
-    "base": "Robe",
-    "ac": 10,
-    "dex": true,
-    "properties": "-",
-    "bonus": 0,
-    "source": "core",
-    "filter": "-"
-  },
-  {
     "name": "Leather",
     "base": "Leather",
     "ac": 11,
     "dex": true,
     "properties": "-",
-    "bonus": 0,
-    "source": "core",
+    "armor": 0,
     "filter": "-"
   },
   {
@@ -25,8 +14,7 @@
     "ac": 13,
     "dex": true,
     "properties": "Disadv on stealth, swim",
-    "bonus": 0,
-    "source": "core",
+    "armor": 0,
     "filter": "-"
   },
   {
@@ -35,18 +23,7 @@
     "ac": 15,
     "dex": false,
     "properties": "Disadv on stealth, no swim",
-    "bonus": 0,
-    "source": "core",
-    "filter": "-"
-  },
-  {
-    "name": "+1 Robe",
-    "base": "Robe",
-    "ac": 10,
-    "dex": true,
-    "properties": "-",
-    "bonus": 1,
-    "source": "core",
+    "armor": 0,
     "filter": "-"
   },
   {
@@ -55,8 +32,7 @@
     "ac": 11,
     "dex": true,
     "properties": "-",
-    "bonus": 1,
-    "source": "core",
+    "armor": 1,
     "filter": "-"
   },
   {
@@ -65,8 +41,7 @@
     "ac": 13,
     "dex": true,
     "properties": "Disadv on stealth, swim",
-    "bonus": 1,
-    "source": "core",
+    "armor": 1,
     "filter": "-"
   },
   {
@@ -75,8 +50,158 @@
     "ac": 15,
     "dex": false,
     "properties": "Disadv on stealth, no swim",
-    "bonus": 1,
-    "source": "core",
+    "armor": 1,
     "filter": "-"
+  },
+
+
+
+  {
+    "name": "Spider Silk Robe",
+    "base": "Robe",
+    "ac": 10,
+    "dex": true,
+    "properties": "-",
+    "description": "A robe woven from the silk of the dreaded phase spider.",
+    "benefit": "Physical damage reduced by 1 while wearing this robe.",
+    "additional": "Immune to Web and spider webs.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 1,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "Rebel's Call",
+    "base": "Leather",
+    "ac": 11,
+    "dex": true,
+    "properties": "-",
+    "description": "This reinforced leather armor bears a golden bell emblem.",
+    "benefit": "Weapon damage increased by +1 while wearing this armor.",
+    "additional": "Once per day, you can cast Shield of Faith with a +4 bonus.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 1,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "Wyrmwull",
+    "base": "Chainmail",
+    "ac": 13,
+    "dex": true,
+    "properties": "Disadv on stealth, swim",
+    "description": "A dragon hunter comissioned this armor to withstand their violent and fiery dispositions.",
+    "benefit": "Fire damage reduced by 3 while wearing this armor.",
+    "additional": "Your hit points increased by +3 while wearing this armor.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 3
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "Pearlescent Helstone Plate",
+    "base": "Plate mail",
+    "ac": 15,
+    "dex": false,
+    "properties": "Disadv on stealth, no swim",
+    "description": "Brilliant colors swirl about the curved surfaces of this armor.",
+    "benefit": "Physical and magical damage reduced by 1 while wearing this armor.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 1,
+      "magical": 1,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
   }
 ]

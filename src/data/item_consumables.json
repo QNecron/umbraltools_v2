@@ -122,8 +122,24 @@
   },
   {
     "name": "Potion of Combat Expertise",
-    "description": "An azure elixir that bubbles and smells of various fruits when opened. ",
+    "description": "An azure elixir that bubbles and smells of various fruits when opened.",
     "benefit": "When you drink this potion you receive a +1 to attack rolls.",
+    "duration": "5 Rounds",
+    "cost": "",
+    "filter": "consumable"
+  },
+  {
+    "name": "Potion of Ironskin",
+    "description": "An obsidan elixir that bubbles and smells of various metals when opened.",
+    "benefit": "When you drink this potion you receive a +1 to AC.",
+    "duration": "5 Rounds",
+    "cost": "",
+    "filter": "consumable"
+  },
+  {
+    "name": "Potion of Wrath",
+    "description": "A crimson elixir that bubbles and smells of various spices when opened.",
+    "benefit": "When you drink this potion you receive a +1 to weapon damage rolls.",
     "duration": "5 Rounds",
     "cost": "",
     "filter": "consumable"

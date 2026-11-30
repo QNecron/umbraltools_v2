@@ -34,7 +34,7 @@
   {
     "name": "Holy Water",
     "description": "Pure water mixed with silver and gold flakes.",
-    "benefit": "When thrown deals 1d6 damage to undead creatures.",
+    "benefit": "When thrown deals 1d4 damage to undead creatures.",
     "duration": "Instant",
     "cost": "2gp",
     "filter": "alchemical"
@@ -52,6 +52,14 @@
     "description": "Sharply scented gray and pink crystals.",
     "benefit": "Causes people inhaling them to regain consciousness.",
     "duration": "Instant",
+    "cost": "8sp",
+    "filter": "alchemical"
+  },
+  {
+    "name": "Sunrod",
+    "description": "Small iron rod with glowing golden tips.",
+    "benefit": "Sheds light to a near distance for 1 hour of real time.",
+    "duration": "1 Hour",
     "cost": "8sp",
     "filter": "alchemical"
   },

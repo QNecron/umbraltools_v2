@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Bracers of Discipline",
+    "description": "Leather bracers with iron clasps that fit comfortably.",
+    "benefit": "Attack rolls and AC increased by +1 while wearing these bracers.",
+    "additional": "",
+    "curse": "",
+    "attack": 1,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "arms"
+  }
+]

@@ -7,6 +7,7 @@ import DataArmors from '../data/item_armors.json';
 import DataWeapons from '../data/item_weapons.json';
 import DataWondrous from '../data/item_wondrous.json';
 import DataWondrousHead from '../data/item_wondrous_head.json';
+import DataWondrousArms from '../data/item_wondrous_arms.json';
 
 import ItemTypes from '../data/item_types.json';
 
@@ -19,9 +20,11 @@ interface DataProps {
   name: string;
   duration?: string;
   description?: string;
+  base?: string;
   benefit?: string;
   additional?: string;
   curse?: string;
+  armor?: string | number;
   filter: string;
 }
 
@@ -31,13 +34,14 @@ const DataItems: DataProps[] = [
   ...DataArmors,
   ...DataWeapons,
   ...DataWondrous,
-  ...DataWondrousHead
+  ...DataWondrousHead,
+  ...DataWondrousArms
 ];
 
 export default function Items() {
 
   const [alpha, alphaUpdate] = useState("*");
-  const [type, typeUpdate] = useState("head");
+  const [type, typeUpdate] = useState("armors");
 
   const Filters = [
     {id: 'type', title: 'Type', data: ItemTypes, state: type, update: typeUpdate, condensed: false},
@@ -73,10 +77,12 @@ export default function Items() {
         // type filter
         if(typeFilter !== type && type !== "*" || typeFilter === "-") return null;
 
+        let itemBonus = <> <strong>Bonus.</strong> +{item.armor} {item.base} </>;
+
         let ItemBenefit = <> <strong>Benefit.</strong> {item.benefit} </>;
         let ItemAdditional = <> <strong>Additional.</strong> {item.additional} </>;
         let ItemCurse = <> <strong>Curse.</strong> {item.curse} </>;
-                
+
         return(
           <Card
             key={index}
@@ -84,6 +90,7 @@ export default function Items() {
             title={item.name}
             badge={item.duration ? item.duration : ""}
             copy_1={item.description}
+            copy_3={item.base ? itemBonus : ""}
             copy_4={item.benefit ? ItemBenefit : null}
             copy_5={item.additional ? ItemAdditional : null}
             copy_6={item.curse ? ItemCurse : null}

@@ -62,6 +62,17 @@
     right: -1px;
   }
 
+}
+
+[data-card="feats"],
+[data-card="spells"] {
+
+  .card__copy_1,
+  .card__copy_2,
+  .card__copy_3 {
+    --card-content-copy-font-size: var(--size-12);
+  }
+
   .card__copy_4 {
     border-top: solid var(--size-01) rgba(var(--color-white), .08);
     padding-top: var(--size-16);
@@ -69,14 +80,15 @@
 
 }
 
-[data-card="feats"],
-[data-card="items"],
-[data-card="spells"] {
+[data-card="items"] {
 
-  .card__copy_1,
-  .card__copy_2,
-  .card__copy_3 {
+  .card__copy_1 {
     --card-content-copy-font-size: var(--size-12);
+  }
+
+  .card__copy_1 {
+    border-bottom: solid var(--size-01) rgba(var(--color-white), .08);
+    padding-bottom: var(--size-16);
   }
 
 }
