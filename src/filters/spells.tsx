@@ -42,8 +42,8 @@ export default function Spells() {
         ))}
       </Dialog>
       <Dialog type="secondary" triggerCopy="Summons" triggerButton="primary">
-        {DataSummons.map((entry) => (
-          <Accordion accordion="summons" title={entry.name} button="primary full">
+        {DataSummons.map((entry, index) => (
+          <Accordion accordion="summons" title={entry.name} button="primary full" key={index}>
             <p><strong>AC:</strong> {entry.ac}</p>
             <p><strong>HP:</strong> {entry.hp}</p>
             <p><strong>ATK:</strong> {entry.atk}</p>
