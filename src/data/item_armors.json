@@ -130,6 +130,43 @@
     },
     "filter": "armors"
   },
+  {
+    "name": "Starlit Robe",
+    "base": "Robe",
+    "ac": 10,
+    "dex": true,
+    "properties": "-",
+    "description": "A robe that resembles the night sky and stars.",
+    "benefit": "Hostile spells targeting you are DC15 (minimum) to cast.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
 
 
 
@@ -207,18 +244,15 @@
     },
     "filter": "armors"
   },
-
-
-
   {
-    "name": "Wyrmwull",
-    "base": "Chainmail",
-    "ac": 13,
+    "name": "Fleshmender",
+    "base": "Leather",
+    "ac": 11,
     "dex": true,
-    "properties": "Disadv on stealth, swim",
-    "description": "A dragon hunter comissioned this armor to withstand their violent and fiery dispositions.",
-    "benefit": "Fire damage reduced by 3 while wearing this armor.",
-    "additional": "Your hit points increased by +3 while wearing this armor.",
+    "properties": "-",
+    "description": "Made from a white deer's hide, this armor show no signs of wear and tear.",
+    "benefit": "Physical damage reduced by 1 while wearing this armor.",
+    "additional": "Once per day, you can cast Regenerate with a +4 bonus.",
     "curse": "",
     "attack": 0,
     "damage": "",
@@ -238,7 +272,47 @@
       "chr": 0
     },
     "resistances": {
-      "physical": 0,
+      "physical": 1,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+
+
+
+  {
+    "name": "Wyrmwull",
+    "base": "Chainmail",
+    "ac": 13,
+    "dex": true,
+    "properties": "Disadv on stealth, swim",
+    "description": "A dragon hunter comissioned this armor to withstand their violent and fiery dispositions.",
+    "benefit": "Physical and fire damage reduced by 3 while wearing this armor.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 3,
       "magical": 0,
       "acid": 0,
       "cold": 0,
@@ -281,6 +355,43 @@
       "cold": 0,
       "electrical": 0,
       "fire": 0
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "Iridescent Chainmail",
+    "base": "Chainmail",
+    "ac": 13,
+    "dex": true,
+    "properties": "Disadv on stealth, swim",
+    "description": "This chainmail shifts hues of green, blue, white, and red that hint to powerful protective magic.",
+    "benefit": "Elemental damage reduced by 3 while wearing this armor.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 3,
+      "cold": 3,
+      "electrical": 3,
+      "fire": 3
     },
     "filter": "armors"
   },
@@ -358,6 +469,43 @@
       "cold": 0,
       "electrical": 0,
       "fire": 0
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "One Dozen Stood",
+    "base": "Plate mail",
+    "ac": 15,
+    "dex": false,
+    "properties": "Disadv on stealth, no swim",
+    "description": "",
+    "benefit": "Fire damage reduced by 3 while wearing this armor.",
+    "additional": "Enemies must succeed on a DC12 strength check in order to move through the close area around you.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 3
     },
     "filter": "armors"
   }

@@ -42,8 +42,8 @@
     "type": "magical"
   },
   {
-    "name": "Embue Spell",
-    "description": "+1 DC to spell casting check, store spell in a weapon or ammunition for up to 1 hour.",
+    "name": "Extend Spell",
+    "description": "+1 DC to spell casting check, spell durations increased by 50%.",
     "action": "action",
     "type": "magical"
   },
