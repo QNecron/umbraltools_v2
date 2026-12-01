@@ -94,6 +94,46 @@
     "filter": "armors"
   },
   {
+    "name": "Raiment of the Seventh Veil",
+    "base": "Robe",
+    "ac": 10,
+    "dex": true,
+    "properties": "-",
+    "description": "This robe has a large emblem that resembles an eye.",
+    "benefit": "You have advantage on checks to avoid the effects of charm, confusion, and domination.",
+    "additional": "Once per day, you can cast Mirror Image with a +4 bonus.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+
+
+
+  {
     "name": "Rebel's Call",
     "base": "Leather",
     "ac": 11,
@@ -130,6 +170,46 @@
     },
     "filter": "armors"
   },
+  {
+    "name": "Cabalist's Gambeson",
+    "base": "Leather",
+    "ac": 11,
+    "dex": true,
+    "properties": "-",
+    "description": "Comissioned by a cabal of mages, this gambeson augments every aspect of magical aptitude.",
+    "benefit": "Spellcasting checks increased by +1 while wearing this armor.",
+    "additional": "Magical damage reduced by 3 while wearing this armor.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 1,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 3,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+
+
+
   {
     "name": "Wyrmwull",
     "base": "Chainmail",
@@ -168,6 +248,46 @@
     "filter": "armors"
   },
   {
+    "name": "The Bloody Links",
+    "base": "Chainmail",
+    "ac": 13,
+    "dex": true,
+    "properties": "Disadv on stealth, swim",
+    "description": "This suit of mail seems to constrict and relax with the rhythm of a heartbeat.",
+    "benefit": "Each time you deal damage with a melee weapon you heal 1 hit point while wearing this armor.",
+    "additional": "Once per day, you can turn a melee attack roll into a critical hit.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+
+
+
+  {
     "name": "Pearlescent Helstone Plate",
     "base": "Plate mail",
     "ac": 15,
@@ -197,6 +317,43 @@
     "resistances": {
       "physical": 1,
       "magical": 1,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "Plate of Ill Payment",
+    "base": "Plate mail",
+    "ac": 15,
+    "dex": false,
+    "properties": "Disadv on stealth, no swim",
+    "description": "This blackend plate armor adjusts to allow its wearer swift retribution.",
+    "benefit": "When struck by a melee attack you may choose to attack back as a free action while wearing this armor.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
       "acid": 0,
       "cold": 0,
       "electrical": 0,

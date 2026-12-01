@@ -80,7 +80,6 @@ export default function Items() {
         let itemBonus = <> <strong>Bonus.</strong> +{item.armor} {item.base} </>;
 
         let ItemBenefit = <> <strong>Benefit.</strong> {item.benefit} </>;
-        let ItemAdditional = <> <strong>Additional.</strong> {item.additional} </>;
         let ItemCurse = <> <strong>Curse.</strong> {item.curse} </>;
 
         return(
@@ -92,7 +91,7 @@ export default function Items() {
             copy_1={item.description}
             copy_3={item.base ? itemBonus : ""}
             copy_4={item.benefit ? ItemBenefit : null}
-            copy_5={item.additional ? ItemAdditional : null}
+            copy_5={item.additional ? item.additional  : null}
             copy_6={item.curse ? ItemCurse : null}
           />
         );
