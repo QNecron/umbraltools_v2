@@ -326,7 +326,7 @@
     "properties": "-",
     "description": "Comissioned by a dwarven explorer, this cuirass enhances the wearer's stamina.",
     "benefit": "You have advantage on checks to avoid the effects of paralyze, prone, and slow.",
-    "additional": "Your hit points increased by +3 while wearing this armor.",
+    "additional": "Hit points increased by +3 while wearing this armor.",
     "curse": "",
     "attack": 0,
     "damage": "",

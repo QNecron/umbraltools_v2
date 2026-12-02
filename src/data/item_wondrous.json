@@ -2,7 +2,7 @@
   {
     "name": "Amulet of Vitality",
     "description": "A gold amulet with a red ruby teardrop at its center.",
-    "benefit": "Your hit points increased by +3 while wearing this amulet.",
+    "benefit": "Hit points increased by +3 while wearing this amulet.",
     "additional": "",
     "curse": "",
     "attack": 0,
@@ -35,7 +35,7 @@
   {
     "name": "Ring of Protection",
     "description": "A bronze ring with a emerald gem in the center.",
-    "benefit": "Your AC and saving throws increased by +1 while wearing this ring.",
+    "benefit": "AC and saving throws increased by +1 while wearing this ring.",
     "additional": "",
     "curse": "",
     "attack": 0,
@@ -68,7 +68,7 @@
   {
     "name": "Cloak of Protection",
     "description": "A heavy cloak with runic glyhs as embroidery.",
-    "benefit": "Your AC and saving throws increased by +1 while wearing this cloak.",
+    "benefit": "AC and saving throws increased by +1 while wearing this cloak.",
     "additional": "",
     "curse": "",
     "attack": 0,
