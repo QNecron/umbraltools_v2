@@ -167,6 +167,43 @@
     },
     "filter": "armors"
   },
+  {
+    "name": "High Harbinger's Robes",
+    "base": "Robe",
+    "ac": 10,
+    "dex": true,
+    "properties": "-",
+    "description": "An aura of death hangs in the air when these blood stained robes are worn.",
+    "benefit": "Magical damage increased by +3 while wearing this robe.",
+    "additional": "Once per day, you cast cast two spells with one action.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "3",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
 
 
 
@@ -273,6 +310,43 @@
     },
     "resistances": {
       "physical": 1,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "Wayfarer's Cuirass",
+    "base": "Leather",
+    "ac": 11,
+    "dex": true,
+    "properties": "-",
+    "description": "Comissioned by a dwarven explorer, this cuirass enhances the wearer's stamina.",
+    "benefit": "You have advantage on checks to avoid the effects of paralyze, prone, and slow.",
+    "additional": "Your hit points increased by +3 while wearing this armor.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 3,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
       "magical": 0,
       "acid": 0,
       "cold": 0,
@@ -395,6 +469,43 @@
     },
     "filter": "armors"
   },
+  {
+    "name": "Hauberk of the Raven",
+    "base": "Chainmail",
+    "ac": 13,
+    "dex": true,
+    "properties": "Adv on stealth, swim",
+    "description": "The suit is black and form-fitting, and the feather-like scales grow in erratic whorls.",
+    "benefit": "You have advantage on stealth checks while wearing this armor.",
+    "additional": "Once per day, you can cast Fly with a +4 bonus.",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "armors"
+  },
 
 
 
@@ -478,7 +589,7 @@
     "ac": 15,
     "dex": false,
     "properties": "Disadv on stealth, no swim",
-    "description": "",
+    "description": "Blackened and scored, this heavy plate bears the mark of a master metalworker.",
     "benefit": "Fire damage reduced by 3 while wearing this armor.",
     "additional": "Enemies must succeed on a DC12 strength check in order to move through the close area around you.",
     "curse": "",
@@ -506,6 +617,43 @@
       "cold": 0,
       "electrical": 0,
       "fire": 3
+    },
+    "filter": "armors"
+  },
+  {
+    "name": "He Carries Many Scars",
+    "base": "Plate mail",
+    "ac": 15,
+    "dex": false,
+    "properties": "Disadv on stealth, no swim",
+    "description": "The armor bears many artificial scars added by the blacksmith to make its wearer intimidating.",
+    "benefit": "When below 50% health your AC is increased by +3 while wearing this armor.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
     },
     "filter": "armors"
   }
