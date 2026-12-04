@@ -4,6 +4,7 @@ import DataAlpha from '../data/alphabet.json';
 import DataAlchemical from '../data/item_alchemical.json';
 import DataConsumable from '../data/item_consumables.json';
 import DataArmors from '../data/item_armors.json';
+import DataShields from '../data/item_shields.json';
 import DataWeapons from '../data/item_weapons.json';
 import DataWondrous from '../data/item_wondrous.json';
 import DataWondrousHead from '../data/item_wondrous_head.json';
@@ -33,6 +34,7 @@ const DataItems: DataProps[] = [
   ...DataAlchemical, 
   ...DataConsumable, 
   ...DataArmors,
+  ...DataShields,
   ...DataWeapons,
   ...DataWondrous,
   ...DataWondrousHead,
@@ -43,7 +45,7 @@ const DataItems: DataProps[] = [
 export default function Items() {
 
   const [alpha, alphaUpdate] = useState("*");
-  const [type, typeUpdate] = useState("misc");
+  const [type, typeUpdate] = useState("shields");
 
   const Filters = [
     {id: 'type', title: 'Type', data: ItemTypes, state: type, update: typeUpdate, condensed: false},
