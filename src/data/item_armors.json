@@ -403,7 +403,7 @@
     "properties": "Disadv on stealth, swim",
     "description": "This suit of mail seems to constrict and relax with the rhythm of a heartbeat.",
     "benefit": "Each time you deal damage with a melee weapon you heal 1 hit point while wearing this armor.",
-    "additional": "Once per day, you can turn a melee attack roll into a critical hit.",
+    "additional": "Once per day, you can turn a regular hit into a critical hit.",
     "curse": "",
     "attack": 0,
     "damage": "",

@@ -1,38 +1,5 @@
 [
   {
-    "name": "Amulet of Vitality",
-    "description": "A gold amulet with a red ruby teardrop at its center.",
-    "benefit": "Hit points increased by +3 while wearing this amulet.",
-    "additional": "",
-    "curse": "",
-    "attack": 0,
-    "damage": "",
-    "damage_melee": "",
-    "damage_range": "",
-    "damage_magic": "",
-    "hit_points": 3,
-    "armor": 0,
-    "saving_throws": 0,
-    "spellcasting": 0,
-    "attributes": {
-      "str": 0,
-      "dex": 0,
-      "con": 0,
-      "int": 0,
-      "wis": 0,
-      "chr": 0
-    },
-    "resistances": {
-      "physical": 0,
-      "magical": 0,
-      "acid": 0,
-      "cold": 0,
-      "electrical": 0,
-      "fire": 0
-    },
-    "filter": "neck"
-  },
-  {
     "name": "Ring of Protection",
     "description": "A bronze ring with a emerald gem in the center.",
     "benefit": "AC and saving throws increased by +1 while wearing this ring.",
@@ -64,39 +31,6 @@
       "fire": 0
     },
     "filter": "accessory"
-  },
-  {
-    "name": "Cloak of Protection",
-    "description": "A heavy cloak with runic glyhs as embroidery.",
-    "benefit": "AC and saving throws increased by +1 while wearing this cloak.",
-    "additional": "",
-    "curse": "",
-    "attack": 0,
-    "damage": "",
-    "damage_melee": "",
-    "damage_range": "",
-    "damage_magic": "",
-    "hit_points": 0,
-    "armor": 1,
-    "saving_throws": 1,
-    "spellcasting": 0,
-    "attributes": {
-      "str": 0,
-      "dex": 0,
-      "con": 0,
-      "int": 0,
-      "wis": 0,
-      "chr": 0
-    },
-    "resistances": {
-      "physical": 0,
-      "magical": 0,
-      "acid": 0,
-      "cold": 0,
-      "electrical": 0,
-      "fire": 0
-    },
-    "filter": "back"
   },
   {
     "name": "Blunting Belt",

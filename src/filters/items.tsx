@@ -8,6 +8,8 @@ import DataShields from '../data/item_shields.json';
 import DataWeapons from '../data/item_weapons.json';
 import DataWondrous from '../data/item_wondrous.json';
 import DataWondrousHead from '../data/item_wondrous_head.json';
+import DataWondrousBack from '../data/item_wondrous_back.json';
+import DataWondrousNeck from '../data/item_wondrous_neck.json';
 import DataWondrousArms from '../data/item_wondrous_arms.json';
 import DataWondrousMisc from '../data/item_wondrous_misc.json';
 
@@ -38,6 +40,8 @@ const DataItems: DataProps[] = [
   ...DataWeapons,
   ...DataWondrous,
   ...DataWondrousHead,
+  ...DataWondrousBack,
+  ...DataWondrousNeck,
   ...DataWondrousArms,
   ...DataWondrousMisc
 ];
@@ -45,7 +49,7 @@ const DataItems: DataProps[] = [
 export default function Items() {
 
   const [alpha, alphaUpdate] = useState("*");
-  const [type, typeUpdate] = useState("shields");
+  const [type, typeUpdate] = useState("neck");
 
   const Filters = [
     {id: 'type', title: 'Type', data: ItemTypes, state: type, update: typeUpdate, condensed: false},
