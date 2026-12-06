@@ -493,5 +493,104 @@
       "fire": 0
     },
     "filter": "neck"
+  },
+  {
+    "name": "Pearl of Lusciousness",
+    "description": "This pearl amulet shimmers vibrant hues when the light hits it just so.",
+    "benefit": "Cold, electrical, and fire damage reduced by 1 while wearing this amulet.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 1,
+      "electrical": 1,
+      "fire": 1
+    },
+    "filter": "neck"
+  },
+  {
+    "name": "Talisman of the Unconquerable",
+    "description": "A vibrant icosahedron ruby with woven solid gold cord.",
+    "benefit": "Saving throws increased by +3 while wearing this amulet.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 3,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "neck"
+  },
+  {
+    "name": "Torc of Defiance",
+    "description": "This copper torc is of simple design, however the runes that line it provide prowerful protection.",
+    "benefit": "You have advantage on saving throws vs charm, confuse, and dominate while wearing this amulet.",
+    "additional": "",
+    "curse": "",
+    "attack": 0,
+    "damage": "",
+    "damage_melee": "",
+    "damage_range": "",
+    "damage_magic": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "neck"
   }
 ]
