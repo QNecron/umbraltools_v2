@@ -49,7 +49,7 @@ const DataItems: DataProps[] = [
 export default function Items() {
 
   const [alpha, alphaUpdate] = useState("*");
-  const [type, typeUpdate] = useState("neck");
+  const [type, typeUpdate] = useState("arms");
 
   const Filters = [
     {id: 'type', title: 'Type', data: ItemTypes, state: type, update: typeUpdate, condensed: false},
