@@ -11,6 +11,7 @@ import DataWondrousHead from '../data/item_wondrous_head.json';
 import DataWondrousBack from '../data/item_wondrous_back.json';
 import DataWondrousNeck from '../data/item_wondrous_neck.json';
 import DataWondrousArms from '../data/item_wondrous_arms.json';
+import DataWondrousWaist from '../data/item_wondrous_waist.json';
 import DataWondrousMisc from '../data/item_wondrous_misc.json';
 
 import ItemTypes from '../data/item_types.json';
@@ -43,13 +44,14 @@ const DataItems: DataProps[] = [
   ...DataWondrousBack,
   ...DataWondrousNeck,
   ...DataWondrousArms,
+  ...DataWondrousWaist,
   ...DataWondrousMisc
 ];
 
 export default function Items() {
 
   const [alpha, alphaUpdate] = useState("*");
-  const [type, typeUpdate] = useState("arms");
+  const [type, typeUpdate] = useState("waist");
 
   const Filters = [
     {id: 'type', title: 'Type', data: ItemTypes, state: type, update: typeUpdate, condensed: false},

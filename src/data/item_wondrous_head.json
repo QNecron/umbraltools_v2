@@ -326,7 +326,7 @@
   {
     "name": "Horns of the Auroch",
     "description": "This heavy iron helm is adorned by two large horns.",
-    "benefit": "Weapons and spells deal +1 cold damage.",
+    "benefit": "Weapons and spells deal +1 cold damage while wearing this helm.",
     "additional": "Immune to being pushed and/or pulled.",
     "curse": "",
     "attack": 0,

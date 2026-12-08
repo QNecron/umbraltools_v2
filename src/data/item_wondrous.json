@@ -33,39 +33,6 @@
     "filter": "accessory"
   },
   {
-    "name": "Blunting Belt",
-    "description": "A belt with metallic segmentations etched with runes.",
-    "benefit": "Physical damage reduced by 1 while wearing this belt.",
-    "additional": "",
-    "curse": "",
-    "attack": 0,
-    "damage": "",
-    "damage_melee": "",
-    "damage_range": "",
-    "damage_magic": "",
-    "hit_points": 0,
-    "armor": 0,
-    "saving_throws": 0,
-    "spellcasting": 0,
-    "attributes": {
-      "str": 0,
-      "dex": 0,
-      "con": 0,
-      "int": 0,
-      "wis": 0,
-      "chr": 0
-    },
-    "resistances": {
-      "physical": 1,
-      "magical": 0,
-      "acid": 0,
-      "cold": 0,
-      "electrical": 0,
-      "fire": 0
-    },
-    "filter": "waist"
-  },
-  {
     "name": "Boots of Speed",
     "description": "These fashionable boots weigh less than a feather.",
     "benefit": "Your movement can be doubled 3 times per day while wearing these boots.",
