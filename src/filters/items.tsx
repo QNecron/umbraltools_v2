@@ -6,13 +6,13 @@ import DataConsumable from '../data/item_consumables.json';
 import DataArmors from '../data/item_armors.json';
 import DataShields from '../data/item_shields.json';
 import DataWeapons from '../data/item_weapons.json';
-import DataWondrous from '../data/item_wondrous.json';
 import DataWondrousHead from '../data/item_wondrous_head.json';
 import DataWondrousBack from '../data/item_wondrous_back.json';
 import DataWondrousNeck from '../data/item_wondrous_neck.json';
 import DataWondrousArms from '../data/item_wondrous_arms.json';
 import DataWondrousWaist from '../data/item_wondrous_waist.json';
 import DataWondrousFeet from '../data/item_wondrous_feet.json';
+import DataWondrousAccessory from '../data/item_wondrous_accessory.json';
 import DataWondrousMisc from '../data/item_wondrous_misc.json';
 
 import ItemTypes from '../data/item_types.json';
@@ -40,20 +40,20 @@ const DataItems: DataProps[] = [
   ...DataArmors,
   ...DataShields,
   ...DataWeapons,
-  ...DataWondrous,
   ...DataWondrousHead,
   ...DataWondrousBack,
   ...DataWondrousNeck,
   ...DataWondrousArms,
   ...DataWondrousWaist,
   ...DataWondrousFeet,
+  ...DataWondrousAccessory,
   ...DataWondrousMisc
 ];
 
 export default function Items() {
 
   const [alpha, alphaUpdate] = useState("*");
-  const [type, typeUpdate] = useState("feet");
+  const [type, typeUpdate] = useState("accessory");
 
   const Filters = [
     {id: 'type', title: 'Type', data: ItemTypes, state: type, update: typeUpdate, condensed: false},
