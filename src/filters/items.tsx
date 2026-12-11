@@ -31,6 +31,7 @@ interface DataProps {
   additional?: string;
   curse?: string;
   armor?: string | number;
+  bonus?: number;
   filter: string;
 }
 
@@ -53,7 +54,7 @@ const DataItems: DataProps[] = [
 export default function Items() {
 
   const [alpha, alphaUpdate] = useState("*");
-  const [type, typeUpdate] = useState("accessory");
+  const [type, typeUpdate] = useState("weapons");
 
   const Filters = [
     {id: 'type', title: 'Type', data: ItemTypes, state: type, update: typeUpdate, condensed: false},
@@ -82,6 +83,7 @@ export default function Items() {
                 
         let alphaFilter = item.name.charAt(0);
         let typeFilter = item.filter;
+        let itemBonus;
 
         // alphabetical filter
         if(alphaFilter !== alpha && alpha !== "*") return null;
@@ -89,7 +91,13 @@ export default function Items() {
         // type filter
         if(typeFilter !== type && type !== "*" || typeFilter === "-") return null;
 
-        let itemBonus = <> <strong>Bonus.</strong> +{item.armor} {item.base} </>;
+        // armors + wondrous
+        if (typeFilter === "weapons") {
+          itemBonus = <> <strong>Bonus.</strong> +{item.bonus} {item.base} </>;
+        }
+        else {
+          itemBonus = <> <strong>Bonus.</strong> +{item.armor} {item.base} </>;
+        }
 
         let ItemBenefit = <> <strong>Benefit.</strong> {item.benefit} </>;
         let ItemCurse = <> <strong>Curse.</strong> {item.curse} </>;

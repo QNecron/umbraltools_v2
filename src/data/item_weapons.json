@@ -4,12 +4,11 @@
     "base": "Bastard Sword",
     "type": "M",
     "range": "C",
-    "damage": "1d8/1d10",
+    "damage_base": "1d8/1d10",
     "damage_1": "1d8",
     "damage_2": "1d10",
     "properties": "V, 2 slots",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -17,10 +16,9 @@
     "base": "Club",
     "type": "M",
     "range": "C",
-    "damage": "1d4",
+    "damage_base": "1d4",
     "properties": "-",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -28,10 +26,9 @@
     "base": "Crossbow",
     "type": "R",
     "range": "F",
-    "damage": "1d6",
+    "damage_base": "1d6",
     "properties": "2H, L",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -39,10 +36,9 @@
     "base": "Dagger",
     "type": "M/R",
     "range": "C/N",
-    "damage": "1d4",
+    "damage_base": "1d4",
     "properties": "F, Th",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -50,12 +46,11 @@
     "base": "Greataxe",
     "type": "M",
     "range": "C",
-    "damage": "1d8/1d10",
+    "damage_base": "1d8/1d10",
     "damage_1": "1d8",
     "damage_2": "1d10",
     "properties": "V, 2 slots",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -63,10 +58,9 @@
     "base": "Greatsword",
     "type": "M",
     "range": "C",
-    "damage": "1d12",
+    "damage_base": "1d12",
     "properties": "2H, 2 slots",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -74,10 +68,9 @@
     "base": "Javelin",
     "type": "M/R",
     "range": "C/F",
-    "damage": "1d4",
+    "damage_base": "1d4",
     "properties": "Th",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -85,10 +78,9 @@
     "base": "Longbow",
     "type": "R",
     "range": "F",
-    "damage": "1d8",
+    "damage_base": "1d8",
     "properties": "2H",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -96,10 +88,9 @@
     "base": "Longsword",
     "type": "M",
     "range": "C",
-    "damage": "1d8",
+    "damage_base": "1d8",
     "properties": "-",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -107,10 +98,9 @@
     "base": "Mace",
     "type": "M",
     "range": "C",
-    "damage": "1d6",
+    "damage_base": "1d6",
     "properties": "-",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -118,10 +108,9 @@
     "base": "Shortbow",
     "type": "R",
     "range": "F",
-    "damage": "1d4",
+    "damage_base": "1d4",
     "properties": "2H",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -129,10 +118,9 @@
     "base": "Shortsword",
     "type": "M",
     "range": "C",
-    "damage": "1d6",
+    "damage_base": "1d6",
     "properties": "-",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -140,10 +128,9 @@
     "base": "Spear",
     "type": "M/R",
     "range": "C/N",
-    "damage": "1d6",
+    "damage_base": "1d6",
     "properties": "Th",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -151,10 +138,9 @@
     "base": "Staff",
     "type": "M",
     "range": "C",
-    "damage": "1d4",
+    "damage_base": "1d4",
     "properties": "2H",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -162,10 +148,9 @@
     "base": "Warhammer",
     "type": "M",
     "range": "C",
-    "damage": "1d10",
+    "damage_base": "1d10",
     "properties": "2H",
     "bonus": 0,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -173,12 +158,11 @@
     "base": "Bastard Sword",
     "type": "M",
     "range": "C",
-    "damage": "1d8/1d10 + 1",
+    "damage_base": "1d8/1d10 + 1",
     "damage_1": "1d8",
     "damage_2": "1d10",
     "properties": "V, 2 slots",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -186,10 +170,9 @@
     "base": "Club",
     "type": "M",
     "range": "C",
-    "damage": "1d4 + 1",
+    "damage_base": "1d4 + 1",
     "properties": "-",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -197,10 +180,9 @@
     "base": "Crossbow",
     "type": "R",
     "range": "F",
-    "damage": "1d6 + 1",
+    "damage_base": "1d6 + 1",
     "properties": "2H, L",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -208,10 +190,9 @@
     "base": "Dagger",
     "type": "M/R",
     "range": "C/N",
-    "damage": "1d4 + 1",
+    "damage_base": "1d4 + 1",
     "properties": "F, Th",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -219,12 +200,11 @@
     "base": "Greataxe",
     "type": "M",
     "range": "C",
-    "damage": "1d8/1d10 + 1",
+    "damage_base": "1d8/1d10 + 1",
     "damage_1": "1d8",
     "damage_2": "1d10",
     "properties": "V, 2 slots",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -232,10 +212,9 @@
     "base": "Greatsword",
     "type": "M",
     "range": "C",
-    "damage": "1d12 + 1",
+    "damage_base": "1d12 + 1",
     "properties": "2H, 2 slots",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -243,10 +222,9 @@
     "base": "Javelin",
     "type": "M/R",
     "range": "C/F",
-    "damage": "1d4 + 1",
+    "damage_base": "1d4 + 1",
     "properties": "Th",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -254,10 +232,9 @@
     "base": "Longbow",
     "type": "R",
     "range": "F",
-    "damage": "1d8 + 1",
+    "damage_base": "1d8 + 1",
     "properties": "2H",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -265,10 +242,9 @@
     "base": "Longsword",
     "type": "M",
     "range": "C",
-    "damage": "1d8 + 1",
+    "damage_base": "1d8 + 1",
     "properties": "-",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -276,10 +252,9 @@
     "base": "Mace",
     "type": "M",
     "range": "C",
-    "damage": "1d6 + 1",
+    "damage_base": "1d6 + 1",
     "properties": "-",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -287,10 +262,9 @@
     "base": "Shortbow",
     "type": "R",
     "range": "F",
-    "damage": "1d4 + 1",
+    "damage_base": "1d4 + 1",
     "properties": "2H",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -298,10 +272,9 @@
     "base": "Shortsword",
     "type": "M",
     "range": "C",
-    "damage": "1d6 + 1",
+    "damage_base": "1d6 + 1",
     "properties": "-",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -309,10 +282,9 @@
     "base": "Spear",
     "type": "M/R",
     "range": "C/N",
-    "damage": "1d6 + 1",
+    "damage_base": "1d6 + 1",
     "properties": "Th",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -320,10 +292,9 @@
     "base": "Staff",
     "type": "M",
     "range": "C",
-    "damage": "1d4 + 1",
+    "damage_base": "1d4 + 1",
     "properties": "2H",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
   },
   {
@@ -331,10 +302,231 @@
     "base": "Warhammer",
     "type": "M",
     "range": "C",
-    "damage": "1d10 + 1",
+    "damage_base": "1d10 + 1",
     "properties": "2H",
     "bonus": 1,
-    "source": "core",
     "filter": "-"
+  },
+
+
+
+  {
+    "name": "Bittercut",
+    "base": "Bastard Sword",
+    "type": "M",
+    "range": "C",
+    "damage_base": "1d8/1d10",
+    "damage_1": "1d8",
+    "damage_2": "1d10",
+    "properties": "V, 2 slots",
+    "description": "This blade causes wounds to spill putrid green bile, the corruption spreads quickly if not treated.",
+    "benefit": "Deals an additional 1d4 acid damage.",
+    "additional": "On critical hit, diseases living creatures.",
+    "curse": "",
+    "bonus": 1,
+    "damage": "1d4 (acid)",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "weapons"
+  },
+  {
+    "name": "Resolution",
+    "base": "Bastard Sword",
+    "type": "M",
+    "range": "C",
+    "damage_base": "1d8/1d10",
+    "damage_1": "1d8",
+    "damage_2": "1d10",
+    "properties": "V, 2 slots",
+    "description": "This ancient blade was forged into a weapon that strikes hard and true.",
+    "benefit": "Critical hits deal 3x the damage.",
+    "additional": "",
+    "curse": "",
+    "bonus": 2,
+    "damage": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "weapons"
+  },
+  {
+    "name": "The Flames of Rhîan",
+    "base": "Bastard Sword",
+    "type": "M",
+    "range": "C",
+    "damage_base": "1d8/1d10",
+    "damage_1": "1d8",
+    "damage_2": "1d10",
+    "properties": "V, 2 slots",
+    "description": "This sabre has posed a mystery to historians and weaponsmiths for two centuries.",
+    "benefit": "Deals an additional 1d4 fire damage and fire damage is reduced by 3.",
+    "additional": "",
+    "curse": "",
+    "bonus": 1,
+    "damage": "1d4 (fire)",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "weapons"
+  },
+
+
+
+  {
+    "name": "The Saint's Cudgel",
+    "base": "Club",
+    "type": "M",
+    "range": "C",
+    "damage_base": "1d4",
+    "properties": "-",
+    "description": "This cudgel is a simple spiked club with a blood stained leather-wrapped handle.",
+    "benefit": "AC increased by +1.",
+    "additional": "On hit, reduces target's armor by 1 for 5 rounds (doesn't stack).",
+    "curse": "",
+    "bonus": 1,
+    "damage": "",
+    "hit_points": 0,
+    "armor": 1,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "weapons"
+  },
+  {
+    "name": "Leader's Labor",
+    "base": "Club",
+    "type": "M",
+    "range": "C",
+    "damage_base": "1d4",
+    "properties": "-",
+    "description": "This club helps hold alliances together by persuasion, coercion, or force, when necessary.",
+    "benefit": "Allies attack rolls increase by +1 if they attack the same target as you.",
+    "additional": "On hit, heals 1 hit point.",
+    "curse": "",
+    "bonus": 1,
+    "damage": "",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "weapons"
+  },
+  {
+    "name": "Barbarian's War Club",
+    "base": "Club",
+    "type": "M",
+    "range": "C",
+    "damage_base": "1d4",
+    "properties": "-",
+    "description": "This heavy wooden club has spilled the blood of countless foreign invaders.",
+    "benefit": "Deals and additional 1d4 damage.",
+    "additional": "On critical hit, slows and weakens living creatures.",
+    "curse": "",
+    "bonus": 0,
+    "damage": "1d4",
+    "hit_points": 0,
+    "armor": 0,
+    "saving_throws": 0,
+    "spellcasting": 0,
+    "attributes": {
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "chr": 0
+    },
+    "resistances": {
+      "physical": 0,
+      "magical": 0,
+      "acid": 0,
+      "cold": 0,
+      "electrical": 0,
+      "fire": 0
+    },
+    "filter": "weapons"
   }
 ]
